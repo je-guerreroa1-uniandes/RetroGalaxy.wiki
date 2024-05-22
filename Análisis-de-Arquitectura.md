@@ -58,4 +58,10 @@ Para las estrellas se creo un sistema especifico que las genera aleatoriamente s
 
 ## Patrones usados
 
+### ECS
+
+### Service Locator
+
+### State
+
 ## Reflexión
