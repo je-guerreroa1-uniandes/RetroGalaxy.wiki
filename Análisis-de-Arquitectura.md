@@ -60,6 +60,8 @@ Para las estrellas se creo un sistema especifico que las genera aleatoriamente s
 
 ### ECS
 
+Se utilizó extensivamente a lo largo del proyecto para poder definir diferentes entidades, compuestas por componentes y almacenadas dentro de Esper. Dicho esto, los diferentes instantes de entidades que debían procesar un cambio en cada iteración del game loop, se procesaban dentro de sistemas, con el fin de centralizar el procesamiento de ciertas entidades en específico dentro de dicho sistema.
+
 ### Service Locator
 
 ### State
