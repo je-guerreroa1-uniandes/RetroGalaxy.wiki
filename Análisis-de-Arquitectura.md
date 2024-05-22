@@ -68,4 +68,6 @@ Esta clase a modo de proveedor de servicios, permite la centralización del func
 
 ### State
 
+Este patrón se enfoca en definir un conjunto de estados enumerados, los cuales se irán transicionando dependiendo del cambio en el estado actual de la entidad que se desea modificar.
+
 ## Reflexión
