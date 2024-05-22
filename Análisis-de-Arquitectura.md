@@ -71,3 +71,7 @@ Esta clase a modo de proveedor de servicios, permite la centralización del func
 Este patrón se enfoca en definir un conjunto de estados enumerados, los cuales se irán transicionando dependiendo del cambio en el estado actual de la entidad que se desea modificar.
 
 ## Reflexión
+
+El desarrollo de juegos es un proceso ágil que, a simple vista, puede parecer similar a cualquier otro proceso de desarrollo. Sin embargo, se enfoca más en la optimización de recursos y en el intercambio constante de información. Además, la arquitectura de código representa un cambio de paradigma al distanciarse de la programación orientada a objetos (OOP), buscando la optimización de la información en uso para cada una de las entidades presentes en una escena o contexto puntual. Este flujo de información a partir de las direcciones en memoria sería impensable utilizando OOP, ya que no se cuenta con objetos provistos de comportamiento. En su lugar, este comportamiento se delega a un sistema para mantener la velocidad de acceso en el game loop.
+
+El game feel del juego se va construyendo a lo largo del desarrollo, haciéndose visible en el primer demo funcional. Las mecánicas planteadas inicialmente van mutando, adaptándose las dinámicas y obteniendo un producto que se ajusta a los gustos del jugador. Sin embargo, se trata de mantener la esencia o identidad ideada al principio para hacer el juego más llamativo y divertido para el usuario.
