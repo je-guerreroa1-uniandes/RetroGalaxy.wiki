@@ -64,6 +64,8 @@ Se utilizó extensivamente a lo largo del proyecto para poder definir diferentes
 
 ### Service Locator
 
+Esta clase a modo de proveedor de servicios, permite la centralización del funcionalidades comunes dentro del juego para evitar la instanciación o carga innecesaria de contenido. Habilitando el acceso a un recurso previamente cargado, a partir de la convención llave-valor.
+
 ### State
 
 ## Reflexión
